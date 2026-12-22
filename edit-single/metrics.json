@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen/Qwen-Image-Edit",
+  "Hardware": "InstinctMI350X",
+  "ssim": 0.9848012924194336,
+  "psnr": 35.496788024902344,
+  "baseline": {
+    "InstinctMI350X": {
+      "ssim": 0.94,
+      "psnr": 28.0
+    }
+  }
+}

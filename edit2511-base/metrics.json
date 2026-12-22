@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen/Qwen-Image-Edit-2511",
+  "Hardware": "InstinctMI350X",
+  "mean_abs_diff": 0.015170330181717873,
+  "p99_abs_diff": 0.22745098173618317,
+  "baseline": {
+    "InstinctMI350X": {
+      "mean_abs_diff": 0.03,
+      "p99_abs_diff": 0.4
+    }
+  }
+}

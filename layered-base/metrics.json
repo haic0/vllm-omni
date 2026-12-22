@@ -1,0 +1,29 @@
+{
+  "model_id": "Qwen/Qwen-Image-Layered",
+  "Hardware": "InstinctMI350X",
+  "layers": [
+    {
+      "layer": 1,
+      "ssim": 0.9985359311103821,
+      "psnr": 57.014808654785156
+    },
+    {
+      "layer": 2,
+      "ssim": 0.9764472842216492,
+      "psnr": 23.588336944580078
+    },
+    {
+      "layer": 3,
+      "ssim": 0.9719662666320801,
+      "psnr": 23.43024253845215
+    }
+  ],
+  "ssim_min": 0.9719662666320801,
+  "psnr_min": 23.43024253845215,
+  "baseline": {
+    "InstinctMI350X": {
+      "ssim": 0.97,
+      "psnr": 30.0
+    }
+  }
+}
